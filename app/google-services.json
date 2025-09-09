@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "657610878982",
+    "project_id": "loginfirebaseauth-cb5c4",
+    "storage_bucket": "loginfirebaseauth-cb5c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657610878982:android:72b71fcedea14c9d04d387",
+        "android_client_info": {
+          "package_name": "com.example.login_firebase_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFxiPr3MRHMxqJv3xUi3h2OEpqrZ10JAs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

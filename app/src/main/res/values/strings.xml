@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Login_Firebase_Auth</string>
+    <string name="title_app">Welcome to APP!</string>
+</resources>
